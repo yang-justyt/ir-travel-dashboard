@@ -15,7 +15,7 @@ const INSIGHTS = {
     "stale": {
       "weekly": true,
       "monthly": true,
-      "quarterly": false
+      "quarterly": true
     }
   },
   "weekly": {
@@ -126,7 +126,7 @@ const INSIGHTS = {
       {
         "tag": "risk",
         "title": "Q3 酒店 RevPAR 转负 -1.6%",
-        "body": "Q3 酒店 RevPAR 同比 <span class=\"num-highlight\">-1.6%</span>，Q2 仍为 +2.0%。ADR 从 +2.9% 落到 <span class=\"num-highlight\">-0.2%</span>，入住率从 -0.8% 落到 <span class=\"num-highlight\">-1.5%</span>。二季度靠房价托住的正增长在三季度没有保住。10 月 RevPAR 回到 +1.2%，11 月为 +5.4%。",
+        "body": "Q3 酒店 RevPAR 同比 <span class=\"num-highlight\">-1.6%</span>，Q2 仍为 +2.0%。ADR 从 +2.9% 落到 <span class=\"num-highlight\">-0.2%</span>，入住率从 -0.8% 落到 <span class=\"num-highlight\">-1.5%</span>。二季度靠房价托住的正增长在三季度没有保住。10 月 RevPAR 回到 +1.2%，11 月为 +4.7%。",
         "refs": [
           "quarterly.q3.hotelRevPAR",
           "quarterly.q2.hotelRevPAR",
@@ -155,7 +155,7 @@ const INSIGHTS = {
       {
         "tag": "outlook",
         "title": "四季度开局国内航空已转负",
-        "body": "10 月是四季度第一个完整月：国内航空民航局口径 -3.7%、三大航 -2.9%，酒店 RevPAR +1.2%，铁路 +4.4%，国际运力缺口 -7.4%。11 月酒店 RevPAR +5.4%，航空和铁路月度尚未入库。接下来看国内航空会不会连续两个月为负，以及酒店正增长能否稳住。",
+        "body": "10 月是四季度第一个完整月：国内航空民航局口径 -3.7%、三大航 -2.9%，酒店 RevPAR +1.2%，铁路 +4.4%，国际运力缺口 -7.4%。11 月酒店 RevPAR +4.7%，航空和铁路月度尚未入库。接下来看国内航空会不会连续两个月为负，以及酒店正增长能否稳住。",
         "refs": [
           "monthly.domAviationCAAC@10月",
           "monthly.domAviationBig3@10月",
@@ -197,7 +197,7 @@ const INSIGHTS = {
       {
         "tag": "risk",
         "title": "Q3 hotel RevPAR turns negative at -1.6%",
-        "body": "Q3 hotel RevPAR was <span class=\"num-highlight\">-1.6%</span> YoY after +2.0% in Q2. ADR fell from +2.9% to <span class=\"num-highlight\">-0.2%</span>, and occupancy from -0.8% to <span class=\"num-highlight\">-1.5%</span>. The second-quarter pattern of rate holding volume positive did not last. RevPAR returned to +1.2% in October and +5.4% in November.",
+        "body": "Q3 hotel RevPAR was <span class=\"num-highlight\">-1.6%</span> YoY after +2.0% in Q2. ADR fell from +2.9% to <span class=\"num-highlight\">-0.2%</span>, and occupancy from -0.8% to <span class=\"num-highlight\">-1.5%</span>. The second-quarter pattern of rate holding volume positive did not last. RevPAR returned to +1.2% in October and +4.7% in November.",
         "refs": [
           "quarterly.q3.hotelRevPAR",
           "quarterly.q2.hotelRevPAR",
@@ -226,7 +226,7 @@ const INSIGHTS = {
       {
         "tag": "outlook",
         "title": "Domestic aviation is already negative at the start of Q4",
-        "body": "October is the first complete month of the fourth quarter: domestic aviation was -3.7% on the CAAC measure and -2.9% for the Big 3, hotel RevPAR +1.2%, railway +4.4%, and the international capacity gap -7.4%. November hotel RevPAR was +5.4%, while aviation and railway months are not in yet. The next readings are whether domestic aviation stays negative for a second month, and whether the hotel recovery holds.",
+        "body": "October is the first complete month of the fourth quarter: domestic aviation was -3.7% on the CAAC measure and -2.9% for the Big 3, hotel RevPAR +1.2%, railway +4.4%, and the international capacity gap -7.4%. November hotel RevPAR was +4.7%, while aviation and railway months are not in yet. The next readings are whether domestic aviation stays negative for a second month, and whether the hotel recovery holds.",
         "refs": [
           "monthly.domAviationCAAC@10月",
           "monthly.domAviationBig3@10月",
