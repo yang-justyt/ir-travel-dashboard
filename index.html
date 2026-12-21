@@ -112,7 +112,9 @@ const DATA = {
       "11/1-11/7",
       "11/8-11/14",
       "11/15-11/21",
-      "11/22-11/28"
+      "11/22-11/28",
+      "11/29-12/5",
+      "12/6-12/12"
     ],
     "hotelOccupancy": [
       -0.11,
@@ -162,7 +164,9 @@ const DATA = {
       0,
       0.0013545969422,
       0.0601995178902,
-      0.019
+      0.019,
+      -0.00800042880957,
+      null
     ],
     "hotelADR": [
       -0.04,
@@ -212,7 +216,9 @@ const DATA = {
       0.02,
       0.0330195174494,
       0.0485789831397,
-      0.029
+      0.029,
+      0.0298266412263,
+      null
     ],
     "hotelRevPAR": [
       -0.14,
@@ -262,7 +268,9 @@ const DATA = {
       0.02,
       0.034418842529,
       0.111702932394,
-      0.049
+      0.049,
+      0.021587586497,
+      null
     ],
     "aviationPax": [
       -0.02,
@@ -312,7 +320,9 @@ const DATA = {
       -0.03,
       -0.02,
       -0.05,
-      -0.05
+      -0.05,
+      -0.07,
+      -0.06
     ],
     "aviationTicket": [
       -0.14,
@@ -362,7 +372,9 @@ const DATA = {
       0.13,
       0.21,
       0.18,
-      0.15
+      0.15,
+      0.13,
+      0.13
     ],
     "aviationFlight": [
       -0.03,
@@ -412,7 +424,9 @@ const DATA = {
       -0.05,
       -0.04,
       -0.07,
-      -0.06
+      -0.06,
+      -0.08,
+      -0.07
     ]
   },
   "monthly": {
@@ -441,7 +455,7 @@ const DATA = {
       -0.00355712430531,
       -0.0107897409906,
       0.0065,
-      0.0201385287081,
+      0.0145107372046,
       null
     ],
     "hotelADR": [
@@ -455,7 +469,7 @@ const DATA = {
       0.00628196910571,
       -0.000650809477691,
       0.0067,
-      0.0326496251473,
+      0.0320850283631,
       null
     ],
     "hotelRevPAR": [
@@ -469,7 +483,7 @@ const DATA = {
       0.002910455905,
       -0.0114335284026,
       0.012,
-      0.0537804437308,
+      0.0473418722841,
       null
     ],
     "domAviationCAAC": [
@@ -593,10 +607,10 @@ const DATA = {
     }
   },
   "meta": {
-    "dataUpdate": "2026-11-28",
+    "dataUpdate": "2026-12-12",
     "dataSource": "STR、民航局、三大航、国铁、航班管家、飞常准",
     "compareBase": "同比2025年（国际航班运力为同比2019年）",
-    "sourceExcel": "国内行业数据_1207.xlsx"
+    "sourceExcel": "国内行业数据_1214.xlsx"
   }
 };
 
@@ -620,7 +634,7 @@ const INSIGHTS = {
     "stale": {
       "weekly": true,
       "monthly": true,
-      "quarterly": false
+      "quarterly": true
     }
   },
   "weekly": {
@@ -731,7 +745,7 @@ const INSIGHTS = {
       {
         "tag": "risk",
         "title": "Q3 酒店 RevPAR 转负 -1.6%",
-        "body": "Q3 酒店 RevPAR 同比 <span class=\"num-highlight\">-1.6%</span>，Q2 仍为 +2.0%。ADR 从 +2.9% 落到 <span class=\"num-highlight\">-0.2%</span>，入住率从 -0.8% 落到 <span class=\"num-highlight\">-1.5%</span>。二季度靠房价托住的正增长在三季度没有保住。10 月 RevPAR 回到 +1.2%，11 月为 +5.4%。",
+        "body": "Q3 酒店 RevPAR 同比 <span class=\"num-highlight\">-1.6%</span>，Q2 仍为 +2.0%。ADR 从 +2.9% 落到 <span class=\"num-highlight\">-0.2%</span>，入住率从 -0.8% 落到 <span class=\"num-highlight\">-1.5%</span>。二季度靠房价托住的正增长在三季度没有保住。10 月 RevPAR 回到 +1.2%，11 月为 +4.7%。",
         "refs": [
           "quarterly.q3.hotelRevPAR",
           "quarterly.q2.hotelRevPAR",
@@ -760,7 +774,7 @@ const INSIGHTS = {
       {
         "tag": "outlook",
         "title": "四季度开局国内航空已转负",
-        "body": "10 月是四季度第一个完整月：国内航空民航局口径 -3.7%、三大航 -2.9%，酒店 RevPAR +1.2%，铁路 +4.4%，国际运力缺口 -7.4%。11 月酒店 RevPAR +5.4%，航空和铁路月度尚未入库。接下来看国内航空会不会连续两个月为负，以及酒店正增长能否稳住。",
+        "body": "10 月是四季度第一个完整月：国内航空民航局口径 -3.7%、三大航 -2.9%，酒店 RevPAR +1.2%，铁路 +4.4%，国际运力缺口 -7.4%。11 月酒店 RevPAR +4.7%，航空和铁路月度尚未入库。接下来看国内航空会不会连续两个月为负，以及酒店正增长能否稳住。",
         "refs": [
           "monthly.domAviationCAAC@10月",
           "monthly.domAviationBig3@10月",
@@ -802,7 +816,7 @@ const INSIGHTS = {
       {
         "tag": "risk",
         "title": "Q3 hotel RevPAR turns negative at -1.6%",
-        "body": "Q3 hotel RevPAR was <span class=\"num-highlight\">-1.6%</span> YoY after +2.0% in Q2. ADR fell from +2.9% to <span class=\"num-highlight\">-0.2%</span>, and occupancy from -0.8% to <span class=\"num-highlight\">-1.5%</span>. The second-quarter pattern of rate holding volume positive did not last. RevPAR returned to +1.2% in October and +5.4% in November.",
+        "body": "Q3 hotel RevPAR was <span class=\"num-highlight\">-1.6%</span> YoY after +2.0% in Q2. ADR fell from +2.9% to <span class=\"num-highlight\">-0.2%</span>, and occupancy from -0.8% to <span class=\"num-highlight\">-1.5%</span>. The second-quarter pattern of rate holding volume positive did not last. RevPAR returned to +1.2% in October and +4.7% in November.",
         "refs": [
           "quarterly.q3.hotelRevPAR",
           "quarterly.q2.hotelRevPAR",
@@ -831,7 +845,7 @@ const INSIGHTS = {
       {
         "tag": "outlook",
         "title": "Domestic aviation is already negative at the start of Q4",
-        "body": "October is the first complete month of the fourth quarter: domestic aviation was -3.7% on the CAAC measure and -2.9% for the Big 3, hotel RevPAR +1.2%, railway +4.4%, and the international capacity gap -7.4%. November hotel RevPAR was +5.4%, while aviation and railway months are not in yet. The next readings are whether domestic aviation stays negative for a second month, and whether the hotel recovery holds.",
+        "body": "October is the first complete month of the fourth quarter: domestic aviation was -3.7% on the CAAC measure and -2.9% for the Big 3, hotel RevPAR +1.2%, railway +4.4%, and the international capacity gap -7.4%. November hotel RevPAR was +4.7%, while aviation and railway months are not in yet. The next readings are whether domestic aviation stays negative for a second month, and whether the hotel recovery holds.",
         "refs": [
           "monthly.domAviationCAAC@10月",
           "monthly.domAviationBig3@10月",
